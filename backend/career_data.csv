@@ -1,0 +1,145 @@
+skills,interests,career
+"numpy, pandas, jupyter, python","insights, research, patterns",Data Scientist
+"prioritization, agile, stakeholders","vision, strategy, market",Product Manager
+"visualization, statistics, jupyter, sql, python","patterns, research",Data Scientist
+"documentation, process mapping, sql","stakeholders, optimization, business",Business Analyst
+"responsive, typescript, react, javascript, html, css","ui, web, user experience, components",Frontend Developer
+"spark, sql, python, airflow","pipelines, quality, big data, streaming",Data Engineer
+"html, css, responsive","components, design systems, web",Frontend Developer
+"python, microservices, java","integration, server",Backend Developer
+"stakeholders, roadmaps, prioritization, analytics","market, vision, users",Product Manager
+"compliance, ethical hacking, networking, siem, linux","security, risk",Cybersecurity Analyst
+"stakeholders, roadmaps, analytics","strategy, delivery, users",Product Manager
+"mlops, python, kubernetes, docker","models, pipelines, deployment, scaling",ML Engineer
+"kubernetes, gpu, pytorch, mlops, docker","scaling, machine learning, pipelines",ML Engineer
+"swift, flutter, kotlin","stores, android",Mobile Developer
+"mobile ui, flutter, apis, swift, kotlin","android, ios",Mobile Developer
+"documentation, excel, process mapping","business, optimization, reporting, analysis",Business Analyst
+"siem, ethical hacking, networking, compliance, linux","incident response, security",Cybersecurity Analyst
+"kotlin, mobile ui, flutter","ios, apps, android",Mobile Developer
+"statistics, sql, numpy, python, jupyter, pandas","patterns, insights",Data Scientist
+"css, responsive, react, webpack","web, ui, components",Frontend Developer
+"compliance, siem, ethical hacking, linux, networking","risk, security, monitoring",Cybersecurity Analyst
+"networking, compliance, ethical hacking, siem","threats, risk, security",Cybersecurity Analyst
+"javascript, typescript, react","user experience, components, web",Frontend Developer
+"flutter, swift, kotlin, react native, apis, mobile ui","stores, ios, android, apps",Mobile Developer
+"accessibility, user research, prototyping, wireframing, figma","journey mapping, creativity, empathy, design",UX Designer
+"linux, siem, compliance, networking, ethical hacking","monitoring, risk, threats, incident response",Cybersecurity Analyst
+"statistics, jupyter, numpy, pandas","patterns, data analysis",Data Scientist
+"networking, azure, terraform, ci cd, aws, containers","cloud, infrastructure",Cloud Engineer
+"docker, gpu, pytorch, mlops","pipelines, scaling, models, machine learning",ML Engineer
+"accessibility, wireframing, figma, user research, prototyping","journey mapping, usability",UX Designer
+"azure, networking, aws","infrastructure, cloud",Cloud Engineer
+"rest, java, databases, microservices, python","architecture, integration, server, scalability",Backend Developer
+"react, webpack, html, responsive, css","components, ui, user experience",Frontend Developer
+"kotlin, react native, flutter","apps, performance",Mobile Developer
+"monitoring, kubernetes, linux, docker, jenkins, git","deployment, pipelines, infrastructure, automation",DevOps Engineer
+"prototyping, accessibility, user research","design, usability, journey mapping, empathy",UX Designer
+"kotlin, swift, mobile ui, flutter","ios, stores, performance, apps",Mobile Developer
+"spark, python, sql, airflow","quality, pipelines, governance, big data",Data Engineer
+"agile, stakeholders, prioritization, analytics, roadmaps","market, vision, users, delivery",Product Manager
+"azure, aws, containers, ci cd","automation, cost, infrastructure",Cloud Engineer
+"monitoring, docker, git, linux, kubernetes, jenkins","automation, reliability",DevOps Engineer
+"kafka, data warehouses, spark, airflow, etl","streaming, governance, big data",Data Engineer
+"process mapping, sql, excel, documentation, requirements","analysis, reporting",Business Analyst
+"prototyping, figma, user research, wireframing","usability, creativity, empathy, design",UX Designer
+"networking, siem, compliance, ethical hacking","risk, incident response, monitoring",Cybersecurity Analyst
+"pytorch, gpu, tensorflow","machine learning, models",ML Engineer
+"docker, monitoring, jenkins, kubernetes","automation, reliability, infrastructure, deployment",DevOps Engineer
+"swift, kotlin, mobile ui","apps, android, stores",Mobile Developer
+"analytics, prioritization, roadmaps, agile","vision, market, strategy",Product Manager
+"roadmaps, stakeholders, prioritization, analytics, agile","vision, delivery, strategy, users",Product Manager
+"user research, prototyping, accessibility, figma, wireframing","journey mapping, creativity, usability",UX Designer
+"user research, wireframing, figma, prototyping, accessibility","journey mapping, empathy, design",UX Designer
+"aws, ci cd, terraform","cost, automation, cloud, reliability",Cloud Engineer
+"kubernetes, git, linux, docker, jenkins, monitoring","deployment, reliability, infrastructure",DevOps Engineer
+"data warehouses, spark, airflow, sql, python, etl","governance, big data",Data Engineer
+"process mapping, documentation, sql","business, stakeholders, analysis, optimization",Business Analyst
+"sql, airflow, python","pipelines, big data, governance",Data Engineer
+"requirements, documentation, excel","optimization, reporting, stakeholders",Business Analyst
+"pandas, sql, visualization","data analysis, research",Data Scientist
+"apis, redis, java, rest","server, scalability, logic",Backend Developer
+"prioritization, stakeholders, roadmaps, analytics","users, strategy",Product Manager
+"typescript, responsive, css, react","components, design systems, web, user experience",Frontend Developer
+"jupyter, numpy, python, sql","experiments, data analysis",Data Scientist
+"redis, java, databases, python","scalability, architecture",Backend Developer
+"stakeholders, analytics, prioritization, agile","strategy, users, vision",Product Manager
+"responsive, javascript, css, webpack, typescript, html","web, ui",Frontend Developer
+"figma, prototyping, wireframing, user research, accessibility","design, creativity, empathy",UX Designer
+"mlops, python, pytorch, tensorflow, docker, kubernetes","deployment, models",ML Engineer
+"pytorch, python, docker, tensorflow","pipelines, models",ML Engineer
+"azure, containers, ci cd, terraform, networking, aws","reliability, automation, infrastructure",Cloud Engineer
+"agile, prioritization, roadmaps","market, delivery, vision, users",Product Manager
+"compliance, ethical hacking, siem, linux, networking","incident response, monitoring, security, risk",Cybersecurity Analyst
+"kubernetes, python, docker","deployment, pipelines, machine learning, models",ML Engineer
+"flutter, react native, swift, apis, mobile ui, kotlin","android, performance, apps, stores",Mobile Developer
+"apis, java, redis, python","scalability, architecture, integration, server",Backend Developer
+"react, javascript, typescript, webpack","user experience, web, components",Frontend Developer
+"data warehouses, python, spark, etl, kafka, airflow","big data, quality",Data Engineer
+"process mapping, sql, requirements","stakeholders, analysis",Business Analyst
+"microservices, apis, rest, python, redis, java","server, scalability, logic, integration",Backend Developer
+"css, html, responsive","components, design systems, user experience, web",Frontend Developer
+"visualization, numpy, pandas","research, insights",Data Scientist
+"python, spark, kafka, sql, data warehouses, airflow","streaming, big data, pipelines",Data Engineer
+"apis, swift, react native","android, stores, performance",Mobile Developer
+"wireframing, prototyping, figma, accessibility, user research","creativity, empathy, journey mapping, usability",UX Designer
+"typescript, css, react, webpack","ui, user experience",Frontend Developer
+"sql, numpy, python, statistics, visualization","data analysis, experiments, insights",Data Scientist
+"swift, react native, apis, kotlin, mobile ui, flutter","ios, performance, stores, apps",Mobile Developer
+"aws, networking, ci cd, azure, containers","cost, cloud, reliability",Cloud Engineer
+"agile, analytics, stakeholders, prioritization, roadmaps","users, strategy, market",Product Manager
+"process mapping, documentation, sql, requirements, excel","stakeholders, optimization, business, reporting",Business Analyst
+"siem, networking, compliance, ethical hacking, linux","risk, monitoring, threats",Cybersecurity Analyst
+"kotlin, react native, apis, mobile ui","stores, performance, android, apps",Mobile Developer
+"jenkins, monitoring, git","pipelines, deployment, reliability",DevOps Engineer
+"sql, python, data warehouses, airflow","quality, streaming, big data",Data Engineer
+"excel, requirements, sql","analysis, business, stakeholders",Business Analyst
+"kafka, airflow, sql","governance, pipelines, big data",Data Engineer
+"java, microservices, python, apis","integration, logic, architecture, server",Backend Developer
+"mlops, docker, gpu","pipelines, deployment, scaling",ML Engineer
+"stakeholders, agile, roadmaps, analytics, prioritization","delivery, strategy, users, vision",Product Manager
+"git, jenkins, linux, monitoring","infrastructure, reliability",DevOps Engineer
+"css, webpack, html","web, ui",Frontend Developer
+"monitoring, git, docker, jenkins, linux","pipelines, reliability, automation, infrastructure",DevOps Engineer
+"accessibility, prototyping, wireframing, figma","usability, creativity, design, empathy",UX Designer
+"kubernetes, docker, git, monitoring, jenkins, linux","automation, reliability, infrastructure, pipelines",DevOps Engineer
+"compliance, ethical hacking, linux, networking, siem","security, threats, incident response",Cybersecurity Analyst
+"prioritization, agile, stakeholders, roadmaps, analytics","users, delivery, market",Product Manager
+"user research, accessibility, prototyping, figma, wireframing","empathy, design, creativity",UX Designer
+"terraform, ci cd, containers","reliability, automation, cloud, cost",Cloud Engineer
+"accessibility, figma, wireframing, prototyping","creativity, empathy, usability",UX Designer
+"javascript, typescript, react, responsive","design systems, web, ui",Frontend Developer
+"jenkins, git, kubernetes","pipelines, deployment, reliability",DevOps Engineer
+"data warehouses, sql, python, spark, airflow, etl","pipelines, big data, quality, streaming",Data Engineer
+"linux, jenkins, kubernetes, monitoring, docker","deployment, reliability",DevOps Engineer
+"linux, siem, compliance, ethical hacking, networking","monitoring, incident response",Cybersecurity Analyst
+"airflow, spark, etl","quality, pipelines",Data Engineer
+"mlops, docker, tensorflow, pytorch","pipelines, scaling, machine learning, deployment",ML Engineer
+"kubernetes, mlops, python","pipelines, models",ML Engineer
+"sql, numpy, jupyter, pandas, visualization","data analysis, insights, patterns, experiments",Data Scientist
+"monitoring, jenkins, git, kubernetes","automation, infrastructure, pipelines",DevOps Engineer
+"jupyter, numpy, statistics, visualization","data analysis, research",Data Scientist
+"ethical hacking, siem, linux","threats, incident response, monitoring",Cybersecurity Analyst
+"ethical hacking, networking, compliance, linux","incident response, risk",Cybersecurity Analyst
+"apis, flutter, kotlin, react native, mobile ui","android, stores, apps, ios",Mobile Developer
+"documentation, excel, process mapping, sql, requirements","analysis, optimization, reporting, stakeholders",Business Analyst
+"python, apis, java, microservices, redis","logic, integration",Backend Developer
+"networking, terraform, ci cd","automation, reliability, infrastructure",Cloud Engineer
+"rest, java, apis","architecture, scalability, integration, logic",Backend Developer
+"containers, networking, aws, terraform","automation, cloud, reliability, infrastructure",Cloud Engineer
+"microservices, apis, rest, databases","architecture, server, logic, scalability",Backend Developer
+"ci cd, terraform, networking, azure, aws, containers","infrastructure, cost, reliability",Cloud Engineer
+"jenkins, docker, git, kubernetes, linux","deployment, automation, reliability, pipelines",DevOps Engineer
+"process mapping, requirements, excel, sql","business, optimization, reporting, analysis",Business Analyst
+"excel, sql, documentation, requirements, process mapping","analysis, optimization, reporting",Business Analyst
+"wireframing, prototyping, figma, user research, accessibility","design, creativity",UX Designer
+"kubernetes, gpu, python","models, machine learning",ML Engineer
+"jupyter, pandas, python, statistics, visualization","experiments, patterns",Data Scientist
+"kafka, spark, python, sql","pipelines, quality, governance, big data",Data Engineer
+"gpu, tensorflow, docker, python","pipelines, deployment, models",ML Engineer
+"requirements, process mapping, sql, documentation, excel","stakeholders, optimization, analysis, business",Business Analyst
+"apis, python, microservices, databases, redis","integration, server, logic",Backend Developer
+"redis, microservices, java, apis, python, databases","logic, server, scalability, integration",Backend Developer
+"visualization, sql, python","insights, experiments, data analysis, patterns",Data Scientist
+"networking, containers, ci cd, azure, aws, terraform","automation, cost, reliability",Cloud Engineer
+"terraform, aws, azure, containers","cost, reliability, automation, cloud",Cloud Engineer

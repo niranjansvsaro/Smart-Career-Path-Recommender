@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progress · Smart Career Path</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="progress">
+    <div class="app-layout">
+      <aside class="sidebar">
+        <a href="index.html" class="logo" style="margin-bottom: 1rem; padding: 0 1rem"><i class="fas fa-rocket"></i> SCPR</a>
+        <a href="dashboard.html"><i class="fas fa-home"></i> Home</a>
+        <a href="quiz.html"><i class="fas fa-clipboard-check"></i> Quiz</a>
+        <a href="roadmap.html"><i class="fas fa-route"></i> Roadmap</a>
+        <a href="progress.html" class="active"><i class="fas fa-tasks"></i> Progress</a>
+        <a href="#" data-logout style="margin-top: auto"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </aside>
+      <div class="main-content progress-page">
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 1rem">
+          <button type="button" class="nav-toggle-theme" data-theme-toggle title="Toggle theme">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+        <h1>Progress tracking</h1>
+        <p style="color: var(--text-muted)">Career focus: <strong id="progress-career-label">—</strong></p>
+
+        <div class="glass progress-summary">
+          <h3 style="margin-top: 0">Overall completion</h3>
+          <p style="font-size: 2rem; font-weight: 800; color: var(--neon); margin: 0" id="progress-pct">0%</p>
+          <div class="global-progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="glass" style="padding: 1.5rem">
+          <h3 style="margin-top: 0">Completed checklist items</h3>
+          <ul id="progress-checklist" style="color: var(--text-muted); padding-left: 1.25rem"></ul>
+        </div>
+      </div>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

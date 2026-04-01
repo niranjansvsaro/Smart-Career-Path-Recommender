@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Career Path Recommender</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="landing">
+    <nav class="navbar">
+      <a href="index.html" class="logo"
+        ><i class="fas fa-rocket"></i> Smart Career Path</a
+      >
+      <ul class="nav-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+      <button type="button" class="nav-toggle-theme" data-theme-toggle title="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="particles" id="particles"></div>
+      <div class="hero-content">
+        <h1>Discover Your Future Career Path 🚀</h1>
+        <p class="subtitle">
+          AI-powered recommendations, personalized roadmaps, and progress tracking — built for ambitious learners.
+        </p>
+        <div class="hero-cta">
+          <a href="login.html" class="btn btn-primary">Get Started</a>
+          <a href="quiz.html" class="btn btn-neon">Take Quiz</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="features">
+      <h2 class="section-title">Why Smart Career Path?</h2>
+      <div class="features-grid">
+        <article class="glass feature-card">
+          <i class="fas fa-brain"></i>
+          <h3>AI Recommendations</h3>
+          <p>
+            Machine learning matches your skills and interests to careers with confidence scores.
+          </p>
+        </article>
+        <article class="glass feature-card">
+          <i class="fas fa-route"></i>
+          <h3>Personalized Roadmap</h3>
+          <p>
+            Phase-by-phase learning paths from foundation to career-ready milestones.
+          </p>
+        </article>
+        <article class="glass feature-card">
+          <i class="fas fa-chart-line"></i>
+          <h3>Track Progress</h3>
+          <p>
+            Check off skills, sync progress to your account, and watch your completion grow.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Smart Career Path Recommender · Flask + scikit-learn · Built for learners worldwide
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

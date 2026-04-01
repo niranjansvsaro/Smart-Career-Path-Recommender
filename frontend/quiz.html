@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skill Assessment · Smart Career Path</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="quiz">
+    <nav class="navbar">
+      <a href="index.html" class="logo"><i class="fas fa-rocket"></i> Smart Career Path</a>
+      <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+      </ul>
+      <button type="button" class="nav-toggle-theme" data-theme-toggle title="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+
+    <main class="quiz-wrap">
+      <div class="quiz-progress-bar"><div class="fill"></div></div>
+      <h1 style="text-align: center; margin-bottom: 0.5rem">Skill Assessment</h1>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem">
+        10 steps — your answers power our ML model
+      </p>
+
+      <div class="quiz-step active glass" data-step="1" style="padding: 2rem">
+        <h2><i class="fas fa-compass" style="color: var(--neon)"></i> Step 1 — Primary interest</h2>
+        <p style="color: var(--text-muted)">Choose the area that excites you most.</p>
+        <div class="interest-grid interest-single">
+          <div class="glass interest-card" data-interest="tech"><span class="emoji">&#128187;</span>Tech</div>
+          <div class="glass interest-card" data-interest="design"><span class="emoji">&#127912;</span>Design</div>
+          <div class="glass interest-card" data-interest="data"><span class="emoji">&#128202;</span>Data</div>
+          <div class="glass interest-card" data-interest="healthcare"><span class="emoji">&#127973;</span>Healthcare</div>
+          <div class="glass interest-card" data-interest="business"><span class="emoji">&#128188;</span>Business</div>
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="2" style="padding: 2rem">
+        <h2>Step 2 — Secondary interest</h2>
+        <p style="color: var(--text-muted)">Where would you like to grow next?</p>
+        <div class="interest-grid interest-single">
+          <div class="glass interest-card" data-interest="tech"><span class="emoji">&#128187;</span>Tech</div>
+          <div class="glass interest-card" data-interest="design"><span class="emoji">&#127912;</span>Design</div>
+          <div class="glass interest-card" data-interest="data"><span class="emoji">&#128202;</span>Data</div>
+          <div class="glass interest-card" data-interest="healthcare"><span class="emoji">&#127973;</span>Healthcare</div>
+          <div class="glass interest-card" data-interest="business"><span class="emoji">&#128188;</span>Business</div>
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="3" style="padding: 2rem">
+        <h2>Step 3 — Third focus</h2>
+        <p style="color: var(--text-muted)">Pick another domain you enjoy.</p>
+        <div class="interest-grid interest-single">
+          <div class="glass interest-card" data-interest="tech"><span class="emoji">&#128187;</span>Tech</div>
+          <div class="glass interest-card" data-interest="design"><span class="emoji">&#127912;</span>Design</div>
+          <div class="glass interest-card" data-interest="data"><span class="emoji">&#128202;</span>Data</div>
+          <div class="glass interest-card" data-interest="healthcare"><span class="emoji">&#127973;</span>Healthcare</div>
+          <div class="glass interest-card" data-interest="business"><span class="emoji">&#128188;</span>Business</div>
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="4" style="padding: 2rem">
+        <h2>Step 4 — Skill ratings</h2>
+        <div class="slider-row">
+          <label>Python / programming <span id="val-python">3</span></label>
+          <input type="range" id="rate-python" min="1" max="5" value="3" />
+        </div>
+        <div class="slider-row">
+          <label>Communication <span id="val-communication">3</span></label>
+          <input type="range" id="rate-communication" min="1" max="5" value="3" />
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="5" style="padding: 2rem">
+        <h2>Step 5 — More skills</h2>
+        <div class="slider-row">
+          <label>Problem solving <span id="val-problemSolving">3</span></label>
+          <input type="range" id="rate-problemSolving" min="1" max="5" value="3" />
+        </div>
+        <div class="slider-row">
+          <label>Creativity <span id="val-creativity">3</span></label>
+          <input type="range" id="rate-creativity" min="1" max="5" value="3" />
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="6" style="padding: 2rem">
+        <h2>Step 6 — Quant skills</h2>
+        <div class="slider-row">
+          <label>Math and analytics <span id="val-math">3</span></label>
+          <input type="range" id="rate-math" min="1" max="5" value="3" />
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.9rem">Honest answers help the model.</p>
+      </div>
+
+      <div class="quiz-step glass" data-step="7" style="padding: 2rem">
+        <h2>Step 7 — Experience level</h2>
+        <div class="goal-options">
+          <button type="button" class="glass goal-option" data-value="student beginner learning">Student / early learner</button>
+          <button type="button" class="glass goal-option" data-value="bootcamp career switch">Bootcamp graduate</button>
+          <button type="button" class="glass goal-option" data-value="professional industry experience">Working professional</button>
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="8" style="padding: 2rem">
+        <h2>Step 8 — Primary goal</h2>
+        <div class="goal-options">
+          <button type="button" class="glass goal-option" data-value="high salary compensation">Maximize earning potential</button>
+          <button type="button" class="glass goal-option" data-value="impact mission purpose">Mission-driven impact</button>
+          <button type="button" class="glass goal-option" data-value="flexibility remote work life balance">Flexibility and balance</button>
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="9" style="padding: 2rem">
+        <h2>Step 9 — Work style</h2>
+        <div class="goal-options">
+          <button type="button" class="glass goal-option" data-value="deep work solo focus">Deep solo focus</button>
+          <button type="button" class="glass goal-option" data-value="collaboration teams agile">Collaborative teams</button>
+          <button type="button" class="glass goal-option" data-value="leadership mentoring stakeholders">Leadership and stakeholders</button>
+        </div>
+      </div>
+
+      <div class="quiz-step glass" data-step="10" style="padding: 2rem">
+        <h2>Step 10 — Timeline</h2>
+        <div class="goal-options">
+          <button type="button" class="glass goal-option" data-value="urgent fast transition 3 months">3 to 6 months</button>
+          <button type="button" class="glass goal-option" data-value="steady plan one year">6 to 12 months</button>
+          <button type="button" class="glass goal-option" data-value="long term multi year journey">1+ years</button>
+        </div>
+      </div>
+
+      <div class="quiz-nav">
+        <button type="button" class="btn btn-ghost" id="quiz-back">Back</button>
+        <button type="button" class="btn btn-primary" id="quiz-next">Next</button>
+      </div>
+    </main>
+
+    <button type="button" class="chatbot-fab" data-chatbot-toggle title="Assistant"><i class="fas fa-message"></i></button>
+    <div class="glass chatbot-panel" id="chatbot-panel">
+      <div class="chatbot-header"><i class="fas fa-robot"></i> Career assistant</div>
+      <div class="chatbot-body" id="chatbot-body">
+        <p>Ask about the quiz or roadmaps.</p>
+      </div>
+      <div class="chatbot-input-row">
+        <input type="text" id="chatbot-input" placeholder="Type a question..." />
+        <button type="button" class="btn btn-primary" id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

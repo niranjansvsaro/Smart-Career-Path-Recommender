@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard · Smart Career Path</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="app-layout">
+      <aside class="sidebar">
+        <a href="index.html" class="logo" style="margin-bottom: 1rem; padding: 0 1rem"><i class="fas fa-rocket"></i> SCPR</a>
+        <a href="dashboard.html"><i class="fas fa-home"></i> Home</a>
+        <a href="quiz.html"><i class="fas fa-clipboard-check"></i> Quiz</a>
+        <a href="roadmap.html"><i class="fas fa-route"></i> Roadmap</a>
+        <a href="progress.html"><i class="fas fa-tasks"></i> Progress</a>
+        <a href="#" data-logout style="margin-top: auto"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </aside>
+      <div class="main-content">
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 1rem">
+          <button type="button" class="nav-toggle-theme" data-theme-toggle title="Toggle theme">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+        <h1 class="welcome-banner" id="welcome-user">Hello 👋</h1>
+
+        <div class="progress-ring-wrap">
+          <div class="progress-ring" style="--p: 0"><span>0%</span></div>
+          <div>
+            <h2 style="margin: 0 0 0.5rem">Your journey</h2>
+            <p style="color: var(--text-muted); max-width: 360px">
+              Complete roadmap tasks to fill the ring. Progress saves locally and syncs when the server is available.
+            </p>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="glass stat-card">
+            <div class="num" id="stat-skills">0</div>
+            <div class="label">Skills learned</div>
+          </div>
+          <div class="glass stat-card">
+            <div class="num" id="stat-courses">0</div>
+            <div class="label">Courses done</div>
+          </div>
+          <div class="glass stat-card">
+            <div class="num" id="stat-projects">0</div>
+            <div class="label">Projects built</div>
+          </div>
+        </div>
+
+        <div class="glass" style="padding: 1.75rem; margin-bottom: 2rem">
+          <h3 style="margin-top: 0"><i class="fas fa-bullseye" style="color: var(--neon)"></i> Recommended career</h3>
+          <p id="dashboard-career" style="font-size: 1.15rem; font-weight: 600">—</p>
+          <a href="recommendation.html" class="btn btn-primary" style="margin-top: 1rem">View details</a>
+          <a href="quiz.html" class="btn btn-ghost" style="margin-top: 1rem; margin-left: 0.5rem">Retake quiz</a>
+        </div>
+
+        <div class="glass resume-section">
+          <h3 style="margin-top: 0"><i class="fas fa-file-lines"></i> Resume keyword check</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem">Paste a snippet; we highlight common tech keywords.</p>
+          <textarea id="resume-text" placeholder="Paste experience or skills from your resume..."></textarea>
+          <button type="button" class="btn btn-neon" id="resume-analyze-btn" style="margin-top: 0.75rem">Analyze</button>
+          <div class="resume-keywords" id="resume-keywords"></div>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="chatbot-fab" data-chatbot-toggle title="Assistant"><i class="fas fa-message"></i></button>
+    <div class="glass chatbot-panel" id="chatbot-panel">
+      <div class="chatbot-header"><i class="fas fa-robot"></i> Career assistant</div>
+      <div class="chatbot-body" id="chatbot-body">
+        <p>Ask about your roadmap or the quiz.</p>
+      </div>
+      <div class="chatbot-input-row">
+        <input type="text" id="chatbot-input" placeholder="Type a question..." />
+        <button type="button" class="btn btn-primary" id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
