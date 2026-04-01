@@ -6,13 +6,7 @@
 window.SCPR_FIREBASE_CONFIG = {
 
 
-  apiKey: "AIzaSyC24MW-TvM9ZQxLhROnV3OeVk6XwumT0KA",
-  authDomain: "smart-career-path-recommender.firebaseapp.com",
-  projectId: "smart-career-path-recommender",
-  storageBucket: "smart-career-path-recommender.firebasestorage.app",
-  messagingSenderId: "225969576046",
-  appId: "1:225969576046:web:35d1da715286328f2fae7f",
-  measurementId: "G-PFN10RGR8N"
+
 };
 
 (function initScprFirebase() {

@@ -47,7 +47,7 @@ Firestore document shape (`users/{uid}`):
 - A **Firebase** project (Blaze not required for Auth + reasonable Firestore usage on free tier for development)
 - Node not required (no bundler)
 
-## Firebase setup
+## Firebase setu
 
 1. Go to [Firebase Console](https://console.firebase.google.com/), create a project.
 2. **Authentication** → Sign-in method → enable **Email/Password**.
